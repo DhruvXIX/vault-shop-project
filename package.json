@@ -1,0 +1,20 @@
+{
+  "name": "vault",
+  "private": true,
+  "packageManager": "pnpm@10.31.0",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "test": "turbo test",
+    "db:generate": "pnpm --filter @vault/db prisma:generate",
+    "db:migrate": "pnpm --filter @vault/db prisma:migrate",
+    "db:reset": "pnpm --filter @vault/db prisma:reset",
+    "db:seed": "pnpm --filter @vault/db prisma:seed"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.6",
+    "typescript": "^5.9.2"
+  }
+}
