@@ -13,8 +13,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-ZA">
-      <body className={`${display.variable} ${ui.variable} ${mono.variable}`}>{children}</body>
+    <html lang="en-ZA" suppressHydrationWarning>
+      <body className={`${display.variable} ${ui.variable} ${mono.variable}`} suppressHydrationWarning>{children}</body>
     </html>
   );
 }
