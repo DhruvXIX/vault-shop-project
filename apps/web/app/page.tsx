@@ -25,7 +25,7 @@ export default async function HomePage() {
   return (
     <SiteShell>
       <section className="hero">
-        <div className="eyebrow">South Africa · physical media marketplace</div>
+        <div className="eyebrow">South Africa - physical media marketplace</div>
         <h1>Physical media, still physical.</h1>
         <p>Independent shops for Blu-rays, retro games, music and books. Real shelves. Collect today.</p>
         <div className="actions">
@@ -85,3 +85,5 @@ export default async function HomePage() {
     </SiteShell>
   );
 }
+
+

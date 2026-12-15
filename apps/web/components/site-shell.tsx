@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { NavAuth } from "@/components/nav-auth";
 
 export function SiteShell({ children }: { children: React.ReactNode }) {
   return (
@@ -9,12 +10,13 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
           <Link href="/stores">Stores</Link>
           <Link href="/browse">Browse</Link>
           <Link href="/dashboard">Sell</Link>
+          <NavAuth />
           <span aria-label="Cart">Cart (0)</span>
         </div>
       </nav>
       {children}
       <footer className="footer">
-        <div>© {new Date().getFullYear()} Vault · Physical media, still physical.</div>
+        <div>(c) {new Date().getFullYear()} Vault - Physical media, still physical.</div>
         <div className="footer-links">
           <Link href="/stores">Stores</Link>
           <Link href="/browse">Browse</Link>

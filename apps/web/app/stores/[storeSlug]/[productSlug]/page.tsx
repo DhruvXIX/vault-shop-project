@@ -45,7 +45,7 @@ export default async function ProductPage({ params }: { params: Params }) {
 
       <div className="detail">
         <div className="gallery">
-          {image ? <Image src={image} alt={product.images[0]?.alt ?? product.title} width={900} height={1125} priority /> : <div className="img-fallback" style={{ height: "100%" }} />}
+          {image ? <Image src={image} alt={product.images[0]?.alt ?? product.title} width={900} height={1125} priority unoptimized /> : <div className="img-fallback" style={{ height: "100%" }} />}
         </div>
 
         <div className="detail-info">
@@ -88,7 +88,7 @@ export default async function ProductPage({ params }: { params: Params }) {
           <div className="product-grid">
             {related.map((p) => (
               <Link key={p.id} href={`/stores/${p.store.slug}/${p.slug}`} className="product">
-                <div className="img">{safeImage(p.images[0]?.url) ? <Image src={p.images[0]!.url} alt={p.title} width={400} height={500} /> : <div className="img-fallback" />}</div>
+                <div className="img">{safeImage(p.images[0]?.url) ? <Image src={p.images[0]!.url} alt={p.title} width={400} height={500} unoptimized /> : <div className="img-fallback" />}</div>
                 <div className="body">
                   <div className="title">{p.title}</div>
                   <div className="price">{formatZar(p.priceCents)}</div>
@@ -102,3 +102,4 @@ export default async function ProductPage({ params }: { params: Params }) {
     </SiteShell>
   );
 }
+

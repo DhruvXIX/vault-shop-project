@@ -19,7 +19,7 @@ export function ProductCard({ product }: { product: ProductCardData }) {
   return (
     <Link href={`/stores/${product.storeSlug}/${product.slug}`} className="product">
       <div className="img">
-        {image ? <Image src={image} alt={product.imageAlt ?? product.title} width={400} height={500} /> : <div className="img-fallback" />}
+        {image ? <Image src={image} alt={product.imageAlt ?? product.title} width={400} height={500} unoptimized /> : <div className="img-fallback" />}
       </div>
       <div className="body">
         <div className="title">{product.title}</div>
